@@ -1,0 +1,94 @@
+/* ---------- Floating / gentle motion ---------- */
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotateX(12deg) rotateZ(-6deg); }
+  50% { transform: translateY(-11px) rotateX(18deg) rotateZ(-2deg); }
+}
+
+@keyframes timer-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+
+/* ---------- Card shine ---------- */
+@keyframes shine-sweep {
+  0% { transform: translateX(-140%) skewX(-12deg); }
+  55%, 100% { transform: translateX(140%) skewX(-12deg); }
+}
+
+/* ---------- Card match / wrong feedback ---------- */
+@keyframes matched-pop {
+  0% { transform: scale(1) rotateY(180deg); }
+  35% { transform: scale(1.12) rotateY(180deg) rotateZ(1.5deg); }
+  60% { transform: scale(0.96) rotateY(180deg); }
+  100% { transform: scale(1) rotateY(180deg); }
+}
+
+@keyframes wrong-shake {
+  10%, 90% { transform: translateX(-2px) rotateX(-3deg) rotateY(180deg); }
+  20%, 80% { transform: translateX(3px) rotateX(3deg) rotateY(180deg); }
+  30%, 70% { transform: translateX(-4px) rotateX(-4deg) rotateY(180deg); }
+  40%, 60% { transform: translateX(4px) rotateX(4deg) rotateY(180deg); }
+  50% { transform: translateX(0) rotateX(0) rotateY(180deg); }
+}
+
+@keyframes hint-pulse {
+  0%, 100% { box-shadow: 0 0 0 rgba(251, 191, 36, 0); }
+  50% { box-shadow: 0 0 28px rgba(251, 191, 36, 0.55); }
+}
+
+@keyframes spark-fly {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(0.3); }
+}
+
+/* ---------- Background ---------- */
+@keyframes blob-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(46px, -34px) scale(1.12); }
+  66% { transform: translate(-34px, 24px) scale(0.94); }
+}
+
+@keyframes particle-rise {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  12% { opacity: var(--p-opacity, 0.5); }
+  88% { opacity: var(--p-opacity, 0.5); }
+  100% { transform: translateY(-88vh) scale(0.55); opacity: 0; }
+}
+
+@keyframes ray-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes grid-pan {
+  from { background-position: 0 0; }
+  to { background-position: 46px 46px; }
+}
+
+/* ---------- Victory ---------- */
+@keyframes confetti-fall {
+  0% { transform: translateY(-6vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(108vh) rotate(760deg); opacity: 0.55; }
+}
+
+@keyframes gold-rise {
+  0% { transform: translateY(30px) scale(1); opacity: 0; }
+  18% { opacity: 0.95; }
+  100% { transform: translateY(-140px) scale(0.25); opacity: 0; }
+}
+
+@keyframes trophy-spin {
+  0%, 100% { transform: rotateY(0deg); }
+  50% { transform: rotateY(360deg); }
+}
+
+@keyframes you-win-pop {
+  0% { transform: scale(0.4) rotateX(-40deg); opacity: 0; }
+  60% { transform: scale(1.12) rotateX(6deg); opacity: 1; }
+  100% { transform: scale(1) rotateX(0deg); opacity: 1; }
+}
